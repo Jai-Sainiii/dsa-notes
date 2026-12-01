@@ -52,29 +52,20 @@ Return the minimum and maximum values present in the BST, as a 2-element array/l
 
 ### 1. Optimal
 
-Simple...
+Simple go to extreme left for min and go to extreme right for max...
 
 **Time:** O(log n) for min + O(log n) for max · **Space:** O(1)
 
 ```javascript
-        let min = 10e9+1, max = -(10e9-1);
-        let node = root;
-        while(node){
-            if(node.val < min) min = node.val;
-            if(node.left){
-                node = node.left;
-                continue;
-            }else node = node.right;
+        let min = root, max = root;
+        while(min.left){
+            min = min.left;
         }
-        while(root){
-            if(root.val > max) max = root.val;
-            if(root.right) {
-                root = root.right;
-                continue;
-            }else root = root.left;
+        while(max.right){
+            max = max.right;
         }
 
-        return [min, max];
+        return [min.val, max.val];
 ```
 
 Source: [`1-optimal.js`](./1-optimal.js)

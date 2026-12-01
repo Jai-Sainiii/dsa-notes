@@ -1,18 +1,9 @@
-        let min = 10e9+1, max = -(10e9-1);
-        let node = root;
-        while(node){
-            if(node.val < min) min = node.val;
-            if(node.left){
-                node = node.left;
-                continue;
-            }else node = node.right;
+        let min = root, max = root;
+        while(min.left){
+            min = min.left;
         }
-        while(root){
-            if(root.val > max) max = root.val;
-            if(root.right) {
-                root = root.right;
-                continue;
-            }else root = root.left;
+        while(max.right){
+            max = max.right;
         }
 
-        return [min, max];
+        return [min.val, max.val];
