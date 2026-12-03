@@ -2,9 +2,9 @@
 
 Problems solved by **Jai-Sainiii**, each with brute force → better → optimal approaches.
 
-**16** problems so far.
+**17** problems so far.
 
-## LeetCode (13)
+## LeetCode (14)
 
 | # | Problem | Difficulty | Notes |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Problems solved by **Jai-Sainiii**, each with brute force → better → optimal
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | [open](./LeetCode/0199-binary-tree-right-side-view) |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | [open](./LeetCode/0236-lowest-common-ancestor-of-a-binary-tree) |
 | 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | [open](./LeetCode/0297-serialize-and-deserialize-binary-tree) |
+| 450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | [open](./LeetCode/0450-delete-node-in-a-bst) |
 | 662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | Medium | [open](./LeetCode/0662-maximum-width-of-binary-tree) |
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Easy | [open](./LeetCode/0700-search-in-a-binary-search-tree) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Medium | [open](./LeetCode/0701-insert-into-a-binary-search-tree) |
