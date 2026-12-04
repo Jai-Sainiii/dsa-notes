@@ -2,14 +2,15 @@
 
 Problems solved by **Jai-Sainiii**, each with brute force → better → optimal approaches.
 
-**18** problems so far.
+**19** problems so far.
 
-## LeetCode (15)
+## LeetCode (16)
 
 | # | Problem | Difficulty | Notes |
 |---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [open](./LeetCode/0001-two-sum) |
 | 94 | [Morris Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | [open](./LeetCode/0094-morris-inorder-traversal) |
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | [open](./LeetCode/0098-validate-binary-search-tree) |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | [open](./LeetCode/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | [open](./LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | 114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Medium | [open](./LeetCode/0114-flatten-binary-tree-to-linked-list) |
