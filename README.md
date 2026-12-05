@@ -2,7 +2,7 @@
 
 Problems solved by **Jai-Sainiii**, each with brute force → better → optimal approaches.
 
-**21** problems so far.
+**22** problems so far.
 
 ## LeetCode (18)
 
@@ -26,6 +26,12 @@ Problems solved by **Jai-Sainiii**, each with brute force → better → optimal
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Medium | [open](./LeetCode/0701-insert-into-a-binary-search-tree) |
 | 863 | [All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/) | Medium | [open](./LeetCode/0863-all-nodes-distance-k-in-binary-tree) |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/) | Medium | [open](./LeetCode/1008-construct-binary-search-tree-from-preorder-traversal) |
+
+## GeeksforGeeks (1)
+
+| # | Problem | Difficulty | Notes |
+|---|---|---|---|
+| predecessor-and-successor | [Predecessor and Successor in BST](https://www.geeksforgeeks.org/problems/predecessor-and-successor/1) | Medium | [open](./GeeksforGeeks/predecessor-and-successor-in-bst) |
 
 ## takeUforward (3)
 
