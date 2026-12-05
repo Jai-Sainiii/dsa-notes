@@ -2,9 +2,9 @@
 
 Problems solved by **Jai-Sainiii**, each with brute force → better → optimal approaches.
 
-**19** problems so far.
+**20** problems so far.
 
-## LeetCode (16)
+## LeetCode (17)
 
 | # | Problem | Difficulty | Notes |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Problems solved by **Jai-Sainiii**, each with brute force → better → optimal
 | 144 | [Morris Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | [open](./LeetCode/0144-morris-preorder-traversal) |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | [open](./LeetCode/0199-binary-tree-right-side-view) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | [open](./LeetCode/0230-kth-smallest-element-in-a-bst) |
+| 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | [open](./LeetCode/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | [open](./LeetCode/0236-lowest-common-ancestor-of-a-binary-tree) |
 | 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | [open](./LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | 450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | [open](./LeetCode/0450-delete-node-in-a-bst) |
