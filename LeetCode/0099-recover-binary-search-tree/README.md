@@ -40,6 +40,7 @@ Explanation: 2 cannot be in the right subtree of 3 because 2 < 3. Swapping 2 and
 | # | Approach | Time | Space |
 |---|---|---|---|
 | 1 | Brute force | O(n) + O(n log n) for sorting + O(n) for traverse again | O(n) for storing inorder |
+| 2 | Optimal | O(n) | O(1) |
 
 ### 1. Brute force
 
@@ -69,6 +70,40 @@ Explanation: 2 cannot be in the right subtree of 3 because 2 < 3. Swapping 2 and
 ```
 
 Source: [`1-brute-force.js`](./1-brute-force.js)
+
+### 2. Optimal
+
+The key observation is find the faulty first node then mark the prev first and root to last because maybe both are faulty ones then find for another if present then mark it last... In the end swap...
+
+**Time:** O(n) · **Space:** O(1)
+
+```javascript
+    let first = null, last = null, prev = null;
+    function solve(root){
+        if(!root) return;
+        solve(root.left)
+        if(prev && (root.val < prev.val)){
+            if(!first){
+                first = prev;
+                last = root;
+            }
+            else{
+                last = root;
+            }
+        }
+        prev = root;
+        solve(root.right);
+    }
+    solve(root);
+
+    let temp = first.val;
+    if(first && last) {
+        first.val = last.val;
+        last.val = temp;
+    }
+```
+
+Source: [`2-optimal.js`](./2-optimal.js)
 
 ---
 
