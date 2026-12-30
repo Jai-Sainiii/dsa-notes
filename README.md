@@ -2,9 +2,9 @@
 
 Problems solved by **Jai-Sainiii**, each with brute force → better → optimal approaches.
 
-**27** problems so far.
+**28** problems so far.
 
-## LeetCode (22)
+## LeetCode (23)
 
 | # | Problem | Difficulty | Notes |
 |---|---|---|---|
@@ -18,6 +18,7 @@ Problems solved by **Jai-Sainiii**, each with brute force → better → optimal
 | 144 | [Morris Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | [open](./LeetCode/0144-morris-preorder-traversal) |
 | 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | [open](./LeetCode/0173-binary-search-tree-iterator) |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | [open](./LeetCode/0199-binary-tree-right-side-view) |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | [open](./LeetCode/0200-number-of-islands) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | [open](./LeetCode/0230-kth-smallest-element-in-a-bst) |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | [open](./LeetCode/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | [open](./LeetCode/0236-lowest-common-ancestor-of-a-binary-tree) |
