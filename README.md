@@ -2,9 +2,9 @@
 
 Problems solved by **Jai-Sainiii**, each with brute force → better → optimal approaches.
 
-**26** problems so far.
+**27** problems so far.
 
-## LeetCode (21)
+## LeetCode (22)
 
 | # | Problem | Difficulty | Notes |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Problems solved by **Jai-Sainiii**, each with brute force → better → optimal
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | [open](./LeetCode/0236-lowest-common-ancestor-of-a-binary-tree) |
 | 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | [open](./LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | 450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | [open](./LeetCode/0450-delete-node-in-a-bst) |
+| 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | [open](./LeetCode/0547-number-of-provinces) |
 | 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) | Easy | [open](./LeetCode/0653-two-sum-iv-input-is-a-bst) |
 | 662 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | Medium | [open](./LeetCode/0662-maximum-width-of-binary-tree) |
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Easy | [open](./LeetCode/0700-search-in-a-binary-search-tree) |
